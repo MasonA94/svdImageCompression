@@ -36,7 +36,7 @@ Open any notebook in `notebooks/`, click "Open in Colab", then Runtime -> Run al
 - C. Eckart and G. Young (1936), The approximation of one matrix by another of lower rank, Psychometrika 1, 211-218.
 
 ## Use of AI tools
-[Teammates: Mason Allison] Claude was used only to double check all the requirements of milestone 5 were fulfilled by Mason Allison.
+Claude was used only to double check all the requirements of milestone 5 were fulfilled by Mason Allison.
 
 ## About
 Mason Allison, Jordan Contave, Matt Carey, JJ Dia, Mason Adams, MATH 344L, University of South Carolina, Fall 2026.
